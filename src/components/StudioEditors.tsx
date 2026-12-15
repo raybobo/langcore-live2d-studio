@@ -16,6 +16,7 @@ import { StudioSlider } from './StudioSlider';
 import { useI18n } from '../i18n/translations';
 import { CUBISM_EXPORT_COPY } from '../export/cubismPrompt';
 import { PartPreviewModal } from './PartPreviewModal';
+import { Meshy3DExportButton } from './Meshy3DExportButton';
 import { useStudioExtras } from './studioI18nExtras';
 import {
   buildPhysicsToggleItems, filterAndGroupParts, filterLayerView, INITIAL_LAYER_VIEW,
@@ -247,6 +248,7 @@ export const LayerEditor: React.FC<LayerEditorProps> = React.memo(
                 <Layers className="w-3 h-3" />
                 <span>{CUBISM_EXPORT_COPY[locale].button}</span>
               </button>
+              <Meshy3DExportButton />
             </div>
           </div>
 
